@@ -1,0 +1,1038 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.0f1 (d1870ce95baf) revision 13731596'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'en' Physical Memory: 16069 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-03-10T15:30:37Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ansof" at "2026-03-10T15:30:37.6044945Z"
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/ansof/OneDrive/Documents/Desktop/Unity Projects/2DPlatformerKit/2D_UnityGame
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+61781
+-licensingIpc
+LicenseClient-ansof
+-job-worker-count
+3
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/ansof/OneDrive/Documents/Desktop/Unity Projects/2DPlatformerKit/2D_UnityGame
+C:/Users/ansof/OneDrive/Documents/Desktop/Unity Projects/2DPlatformerKit/2D_UnityGame
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [29200]  Target information:
+
+Player connection [29200]  * "[IP] 11.21.15.189 [Port] 0 [Flags] 2 [Guid] 736240069 [EditorId] 736240069 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-EH5SI31) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [29200] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [29200] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 29.12 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.0f1 (d1870ce95baf)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/ansof/OneDrive/Documents/Desktop/Unity Projects/2DPlatformerKit/2D_UnityGame/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics (ID=0x8a56)
+    Vendor:   Intel
+    VRAM:     8034 MB
+    Driver:   27.20.100.9126
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56972
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.0f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.016837 seconds.
+- Loaded All Assemblies, in  2.936 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.858 seconds
+Domain Reload Profiling: 5779ms
+	BeginReloadAssembly (906ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (266ms)
+	RebuildNativeTypeToScriptingClass (81ms)
+	initialDomainReloadingComplete (293ms)
+	LoadAllAssembliesAndSetupDomain (1373ms)
+		LoadAssemblies (854ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1355ms)
+			TypeCache.Refresh (1345ms)
+				TypeCache.ScanAssembly (1260ms)
+			BuildScriptInfoCaches (1ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (2860ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2522ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (259ms)
+			SetLoadedEditorAssemblies (18ms)
+			BeforeProcessingInitializeOnLoad (479ms)
+			ProcessInitializeOnLoadAttributes (1115ms)
+			ProcessInitializeOnLoadMethodAttributes (650ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              6213f43f07d74a77bd90cf29b7e86292
+  Correlation Id:          0bd4794eed8220808d962979cabdaee2
+  External correlation Id: 3166459108457628216
+  Machine Id:              XPShDx5xX0Diie3dI15FNgHy9bA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ansof" (connect: 0.00s, validation: 0.01s, handshake: 13.35s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ansof-notifications" at "2026-03-10T15:30:50.96499Z"
+[Licensing::Module] Licensing Background thread has ended after 13.36s
+[Licensing::Module] Licensing is initialized (took 3.01s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 1375854994180-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  9.067 seconds
+Refreshing native plugins compatible for Editor in 4.91 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  6.171 seconds
+Domain Reload Profiling: 15196ms
+	BeginReloadAssembly (4367ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (60ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (211ms)
+	RebuildCommonClasses (322ms)
+	RebuildNativeTypeToScriptingClass (131ms)
+	initialDomainReloadingComplete (289ms)
+	LoadAllAssembliesAndSetupDomain (3914ms)
+		LoadAssemblies (3112ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1563ms)
+			TypeCache.Refresh (1340ms)
+				TypeCache.ScanAssembly (1273ms)
+			BuildScriptInfoCaches (180ms)
+			ResolveRequiredComponents (31ms)
+	FinalizeReload (6173ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (5589ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (1222ms)
+			ProcessInitializeOnLoadAttributes (3262ms)
+			ProcessInitializeOnLoadMethodAttributes (1040ms)
+			AfterProcessingInitializeOnLoad (51ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (45ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Refreshing native plugins compatible for Editor in 6.73 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6928 unused Assets / (4.0 MB). Loaded Objects now: 7759.
+Memory consumption went from 151.6 MB to 147.5 MB.
+Total: 31.672300 ms (FindLiveObjects: 2.345700 ms CreateObjectMapping: 2.446800 ms MarkObjects: 20.908200 ms  DeleteObjects: 5.969000 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 2088.726740 seconds.
+  path: Assets/Sprites/Title Image.png
+  artifactKey: Guid(e3a2dabeb434d164c9c681557cd2ddf2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Image.png using Guid(e3a2dabeb434d164c9c681557cd2ddf2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5c1b094cf4e690e564768a9cc18e664a') in 0.3186819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.466284 seconds.
+  path: Assets/Sprites/Title Image.png
+  artifactKey: Guid(e3a2dabeb434d164c9c681557cd2ddf2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Image.png using Guid(e3a2dabeb434d164c9c681557cd2ddf2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72bd40e7382c4a59d0aef83b736d0c8a') in 0.9097669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 98.198772 seconds.
+  path: Assets/Sprites/title.png
+  artifactKey: Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/title.png using Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '15cc865f389f3d5a93dff712bdf3c693') in 0.216864 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.532653 seconds.
+  path: Assets/Sprites/title.png
+  artifactKey: Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/title.png using Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2f7a5162cc744987b2c9ff8a795e3de7') in 0.0944865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 97.021563 seconds.
+  path: Assets/Sprites/title.png
+  artifactKey: Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/title.png using Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9f4ccbc0451fdd809185b5fbb5225d6e') in 0.096933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.760154 seconds.
+  path: Assets/Sprites/title.png
+  artifactKey: Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/title.png using Guid(587bd6cec6981a24f8c959ad1ee50edc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd9dd01fdbad0d94c024afe8c35d82997') in 0.051275 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 238.640603 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '007cdb0e274be039d232ad0b2a4a3ed9') in 0.1610656 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.594115 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cb4bf1e809aabddde3d93846d26ff6ca') in 0.0837596 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.374320 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '538b97116f0aa5aa57604cda741b9c86') in 0.1027794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.662914 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ca31e1aa29a6f0dac481dfac5a18597b') in 0.0869204 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 235.030658 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '44fd2f4048ffcb6ed842efd59f17b190') in 0.3912916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 42
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.358576 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9e11446592db27539cc254f088dfff89') in 0.2552837 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 42
+
+========================================================================
+Received Import Request.
+  Time since last request: 89.835301 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '505affc3cc89a80f66859eed19122db4') in 0.3112994 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 42
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.173412 seconds.
+  path: Assets/Sprites/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e964612446bc6175dfc48f4389671cc4') in 0.1196994 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 42
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.407084 seconds.
+  path: Assets/Sprites/Title Pallete
+  artifactKey: Guid(f32f084a9af014e4ea8d4dccc60370f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete using Guid(f32f084a9af014e4ea8d4dccc60370f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '11c9759e2cc0b9ebadcf96e46b49a4f3') in 0.0008313 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.746513 seconds.
+  path: Assets/Sprites/Title Pallete
+  artifactKey: Guid(f32f084a9af014e4ea8d4dccc60370f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete using Guid(f32f084a9af014e4ea8d4dccc60370f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '100b7440face42a5994c8c8e478c360e') in 0.0292448 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.341690 seconds.
+  path: Assets/Sprites/Title Pallete/actual title.png
+  artifactKey: Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title.png using Guid(28a7b4782ae00a9478042c2afab5be0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f0d0c513959e8e495078aca15028ed81') in 0.0888934 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 42
+
+========================================================================
+Received Import Request.
+  Time since last request: 75.832093 seconds.
+  path: Assets/Sprites/Title Pallete/Ant Collony.prefab
+  artifactKey: Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Ant Collony.prefab using Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b233d1473d9c04135efdc2191b84ceb4') in 0.1366723 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.353223 seconds.
+  path: Assets/Sprites/Title Pallete/Ant Collony.prefab
+  artifactKey: Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/Ant Collony.prefab using Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6b24b5bd506c3e76a620a57c80fbbe5') in 1.0833107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 35.367298 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_3.asset
+  artifactKey: Guid(2e2746be77a45b34fa4305290c6734e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_3.asset using Guid(2e2746be77a45b34fa4305290c6734e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ae42308e2de3301e218eecddf2cbc1a7') in 0.0625269 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_19.asset
+  artifactKey: Guid(f4a47ba9d25981543857940edb60973e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_19.asset using Guid(f4a47ba9d25981543857940edb60973e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '45ddb0b094c7848cc5fa9d70e3bc97e1') in 0.049757 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000233 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_8.asset
+  artifactKey: Guid(c97c17ed5ab92084f980c359b1b1a930) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_8.asset using Guid(c97c17ed5ab92084f980c359b1b1a930) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9683a460b43699d6bae0c4dc87c2c14e') in 0.0494697 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_23.asset
+  artifactKey: Guid(0c7eba60d6e5d24449b192e8489dcaf8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_23.asset using Guid(0c7eba60d6e5d24449b192e8489dcaf8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ce8067a8e8ee1508bc370bf2a2607e17') in 0.1141068 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_0.asset
+  artifactKey: Guid(97baf815482c08b45b29957e31ba27e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_0.asset using Guid(97baf815482c08b45b29957e31ba27e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a3483157a64b756bac8431d0de357cfc') in 0.0422799 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_14.asset
+  artifactKey: Guid(8bb9c47a675c98047bc22a16b0602c82) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_14.asset using Guid(8bb9c47a675c98047bc22a16b0602c82) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6dbbaa9a25eadad27a26d4463c2885ad') in 0.0473633 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_13.asset
+  artifactKey: Guid(90f2c28f6f3f65a43a57acca35e4b404) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_13.asset using Guid(90f2c28f6f3f65a43a57acca35e4b404) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '08148bf571b5911374792ebd27868b54') in 0.0346919 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Sprites/Title Pallete/Ant Collony.prefab
+  artifactKey: Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Ant Collony.prefab using Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ead2e7ed07f9afd6ed4f42026d6bb769') in 0.0472328 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_12.asset
+  artifactKey: Guid(06dd3fb73c349dd4d9abb6cc6d393176) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_12.asset using Guid(06dd3fb73c349dd4d9abb6cc6d393176) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af9f918478b8b42718ae4e53ea280352') in 0.1009256 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_1.asset
+  artifactKey: Guid(f8ed63df7a09aab4bbb536045e6fa85a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_1.asset using Guid(f8ed63df7a09aab4bbb536045e6fa85a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8bdbfbe6860a213d7da3c6236bb6cea2') in 0.041582 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_24.asset
+  artifactKey: Guid(9ec843176066af748b1cce0de42c4e90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_24.asset using Guid(9ec843176066af748b1cce0de42c4e90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6beb54e92bd683df377814e732e9cc63') in 0.1011595 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_31.asset
+  artifactKey: Guid(62ca2b93545f62f419ea28d1193f51af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_31.asset using Guid(62ca2b93545f62f419ea28d1193f51af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '64e18cc28d6d482ae7f0c36594110401') in 0.0343231 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_22.asset
+  artifactKey: Guid(1b21f42cd24eb494f96303b438dc4d6a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_22.asset using Guid(1b21f42cd24eb494f96303b438dc4d6a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f826bc5a80ed35f108654fcaa73d14b0') in 0.107942 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_33.asset
+  artifactKey: Guid(f6f1c37f35aa0d74186e7fc0061892ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_33.asset using Guid(f6f1c37f35aa0d74186e7fc0061892ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7ec84cfe4f2d0944602413e243503efa') in 0.0522459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_39.asset
+  artifactKey: Guid(ec45d0431148e304ea57ea1218c72c91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_39.asset using Guid(ec45d0431148e304ea57ea1218c72c91) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b352b116a50690230e6405e063f3b45d') in 0.1263929 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_26.asset
+  artifactKey: Guid(bb421fd345aa5d84eb288deac22312e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_26.asset using Guid(bb421fd345aa5d84eb288deac22312e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '74e1ea9b076b1a48155c991bbe93ef31') in 0.0444793 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_6.asset
+  artifactKey: Guid(49c5bb70e7ad7e94585f8a3dfa713090) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_6.asset using Guid(49c5bb70e7ad7e94585f8a3dfa713090) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b3a1f60e65ca5ac774538fc9de0c730') in 0.1301725 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_9.asset
+  artifactKey: Guid(ecd129a528be90042aa05b44426b89af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_9.asset using Guid(ecd129a528be90042aa05b44426b89af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '606076cfc20ac43d0814c4d359e3507a') in 0.0590986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_28.asset
+  artifactKey: Guid(18ced5514bdaa4a45b3a1624bf8e37c8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_28.asset using Guid(18ced5514bdaa4a45b3a1624bf8e37c8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fd7f5fa3d0ddcfd184c5416830edbd2e') in 0.0513131 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_32.asset
+  artifactKey: Guid(ba45f2dc89619804d98762df5dc517d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_32.asset using Guid(ba45f2dc89619804d98762df5dc517d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '99fe3dd2dc86566e3b7d4d78e078c706') in 0.1462181 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_38.asset
+  artifactKey: Guid(fd8ef284604be8849ac9d062d5900156) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/actual title_38.asset using Guid(fd8ef284604be8849ac9d062d5900156) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '013fd2ec1a6ae1bfb0361332670a88da') in 0.0364127 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 61.261848 seconds.
+  path: Assets/Sprites/Title Pallete/Ant Collony.prefab
+  artifactKey: Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Ant Collony.prefab using Guid(ec4b269f4b4d5414cb396214408ab91e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd17f6c65a4f94072d225c9ae04afc955') in 0.0406727 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 266.739776 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_0.asset
+  artifactKey: Guid(97baf815482c08b45b29957e31ba27e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_0.asset using Guid(97baf815482c08b45b29957e31ba27e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0e83a758b02e814137f55f3bfa5a3ef2') in 0.05058 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_7.asset
+  artifactKey: Guid(3fc690a50d4eff54a8d5807e0d9e2380) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_7.asset using Guid(3fc690a50d4eff54a8d5807e0d9e2380) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c0d4f9e8b02e4002f533b57944c49869') in 0.0342981 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_4.asset
+  artifactKey: Guid(d294e71127bb714419f007aa3e76a7a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_4.asset using Guid(d294e71127bb714419f007aa3e76a7a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2104413aab63df51e0efd00032b11f28') in 0.025249 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_10.asset
+  artifactKey: Guid(d2b89a7842d08fc41a6c1cb141a24348) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_10.asset using Guid(d2b89a7842d08fc41a6c1cb141a24348) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd31f7a87f6a10a8b4a20d9cb7a8f0081') in 0.0270839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_19.asset
+  artifactKey: Guid(f4a47ba9d25981543857940edb60973e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_19.asset using Guid(f4a47ba9d25981543857940edb60973e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f4de8307f7e5ba0342f8731e14c4cbcf') in 0.0287943 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_20.asset
+  artifactKey: Guid(b056fa44b7b54dd4490c7a8e7bdb28f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_20.asset using Guid(b056fa44b7b54dd4490c7a8e7bdb28f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5352e89078cab6f3bd26b260a2d853c4') in 0.0356027 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_15.asset
+  artifactKey: Guid(12760b4422a16c74aab61176851e774d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_15.asset using Guid(12760b4422a16c74aab61176851e774d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a364c1f3380369b1dce4d8878f526e7') in 0.043405 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_11.asset
+  artifactKey: Guid(4090ee0da8d170d4da9590a4d25b3813) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_11.asset using Guid(4090ee0da8d170d4da9590a4d25b3813) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5206e78bd59cbf6a042cf75e840dcec2') in 0.0383207 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_12.asset
+  artifactKey: Guid(06dd3fb73c349dd4d9abb6cc6d393176) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_12.asset using Guid(06dd3fb73c349dd4d9abb6cc6d393176) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a53eacf8e1e4e6f30b6d5ba9e6f7ecea') in 0.0244274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_14.asset
+  artifactKey: Guid(8bb9c47a675c98047bc22a16b0602c82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_14.asset using Guid(8bb9c47a675c98047bc22a16b0602c82) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dde974d8ebfdc15fd7bd1d3fba382f91') in 0.033521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_2.asset
+  artifactKey: Guid(908ff3f7b0ee7d146ab3feb0d012579b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_2.asset using Guid(908ff3f7b0ee7d146ab3feb0d012579b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8dca3fb0282cbe945e59fd25aca772b8') in 0.0298907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/Sprites/Title Pallete/actual title_18.asset
+  artifactKey: Guid(8dab680e8e8f643439629a3815710623) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Title Pallete/actual title_18.asset using Guid(8dab680e8e8f643439629a3815710623) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '18458a55e71f270ee13c814eae3c54c8') in 0.0369598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 258.336929 seconds.
+  path: Assets/Sprites/Tileset.png
+  artifactKey: Guid(3e4f9ea109ec3b14aaa44225c83e1454) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Tileset.png using Guid(3e4f9ea109ec3b14aaa44225c83e1454) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c5fff01edffaf2c70c65b99b1374efb4') in 0.1567485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.555075 seconds.
+  path: Assets/Sprites/Tileset.png
+  artifactKey: Guid(3e4f9ea109ec3b14aaa44225c83e1454) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Tileset.png using Guid(3e4f9ea109ec3b14aaa44225c83e1454) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49652cbb58cd4bfb1a33a09bbcb9dd03') in 0.0847549 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 239.244708 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8b2e117d1631789c721bc4237eb294ab') in 0.1463959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.616587 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0240fca77514d5936f47c0c9ed3dbf5f') in 0.0491602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 46.674358 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f5584b44e30b8ac0f039e8aae077f846') in 0.1089266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.535150 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '58ab4806337cdabfb959b5d586c3b455') in 0.0768254 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.133724 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a42c29806d05b5c07cc7c415f5a96ed9') in 0.1019493 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.568226 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c58d7976513aecf52d9331802ef36823') in 0.0568215 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 56.570370 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '27720ac480cca6d8e58446059977a0fe') in 0.4212174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 71
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.241363 seconds.
+  path: Assets/Sprites/Tileset 1.png
+  artifactKey: Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Tileset 1.png using Guid(8bf3a489d00b0274b9c4d9b2e1bdeb5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8d83d3476ff21cd27241144e3bce802e') in 0.1506216 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 71
+
+========================================================================
+Received Import Request.
+  Time since last request: 35.211047 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_43.asset
+  artifactKey: Guid(4f15502a7fa5bce4bb0f55c650c1d1a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_43.asset using Guid(4f15502a7fa5bce4bb0f55c650c1d1a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '737eaf89d7cbc03741290c43593c5d56') in 0.0388067 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_53.asset
+  artifactKey: Guid(1a14f4075e429ff4bb7f3207a33529a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_53.asset using Guid(1a14f4075e429ff4bb7f3207a33529a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6170e316a8fd34e4af086ef2f80d483b') in 0.0627586 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_46.asset
+  artifactKey: Guid(ce7d83f72d7c8884586e7d5cbe319c36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_46.asset using Guid(ce7d83f72d7c8884586e7d5cbe319c36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6f6e6386bbe3892896eff4cfdd4b86e2') in 0.0504241 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_60.asset
+  artifactKey: Guid(dfff63b9d85f9094c84ee9e0b120ac7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_60.asset using Guid(dfff63b9d85f9094c84ee9e0b120ac7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '77a106044ac769a9b0da8dcc29b695df') in 0.0346542 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_41.asset
+  artifactKey: Guid(e7581cdb1d50b62458aca3d9f45f682b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_41.asset using Guid(e7581cdb1d50b62458aca3d9f45f682b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8237f559c6966e761ca67993f3fb1fa0') in 0.0489366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_9.asset
+  artifactKey: Guid(3387b8689b099e743b2f11704d04e627) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_9.asset using Guid(3387b8689b099e743b2f11704d04e627) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a36b3619fe01fd1382482d35acdfe20a') in 0.0714148 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_1.asset
+  artifactKey: Guid(568c600dd06fa384ba1298a013dffbad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_1.asset using Guid(568c600dd06fa384ba1298a013dffbad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bac6115877b7e97a7d3bbf800f0fe8e8') in 0.0352153 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_35.asset
+  artifactKey: Guid(c78c0047a4e7b2d41b31933939359974) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_35.asset using Guid(c78c0047a4e7b2d41b31933939359974) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0c292d1fb6929db3ab886c9443657e08') in 0.0583907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_13.asset
+  artifactKey: Guid(dae5f7094755a7d4cbd756f35c8bbc2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_13.asset using Guid(dae5f7094755a7d4cbd756f35c8bbc2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1d57890eae14a5c47401787f025b3fcd') in 0.0611983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_30.asset
+  artifactKey: Guid(a9fde4abe3fce934dbc8ffb4d2cacdcc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_30.asset using Guid(a9fde4abe3fce934dbc8ffb4d2cacdcc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db8bae2593e1a96584b45a35ad908ffc') in 0.0509381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_7.asset
+  artifactKey: Guid(f9c1da20fbb9d4b49a1395ece787130c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_7.asset using Guid(f9c1da20fbb9d4b49a1395ece787130c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9de8695e74f076528e463a93474eff85') in 0.0496386 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_25.asset
+  artifactKey: Guid(a0ee83cf846733b4496fea4f093d131b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_25.asset using Guid(a0ee83cf846733b4496fea4f093d131b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e1335f512ae244db9d9a39af6909310f') in 0.0328715 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_65.asset
+  artifactKey: Guid(1d0da288f0122204eb97eef4e58fe185) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_65.asset using Guid(1d0da288f0122204eb97eef4e58fe185) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8ab6e84846ead2750017d19faa2ebcf4') in 0.0436908 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_42.asset
+  artifactKey: Guid(ee748bab294b02a41bef4db3d691fd79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_42.asset using Guid(ee748bab294b02a41bef4db3d691fd79) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '425d7645cbf3d4e1e4efd699596701b8') in 0.0328735 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_45.asset
+  artifactKey: Guid(c069b6c826069744e8b06b5b6a12b546) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_45.asset using Guid(c069b6c826069744e8b06b5b6a12b546) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd44fb0aca8ad412985869be46865e3aa') in 0.0406613 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_29.asset
+  artifactKey: Guid(5f5433ea24c45fa4297a5b367282b9f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_29.asset using Guid(5f5433ea24c45fa4297a5b367282b9f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dbb53ea6191f49aa15f4feca32540e3a') in 0.0417457 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_5.asset
+  artifactKey: Guid(04ddfe46a7df2924dbf95408f09604a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_5.asset using Guid(04ddfe46a7df2924dbf95408f09604a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a85128df43171db646ffab0152a9ad4f') in 0.0427781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_44.asset
+  artifactKey: Guid(8dccfa8e45c090c47b548f77c80cb2da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_44.asset using Guid(8dccfa8e45c090c47b548f77c80cb2da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c0d90c6577a0ea7bbf3a76bfe9224c0d') in 0.0522781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_61.asset
+  artifactKey: Guid(566ebc113417f2e49b25c3c2070b87bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_61.asset using Guid(566ebc113417f2e49b25c3c2070b87bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd1aa7dfb6013995cb1df9ed822c6b317') in 0.0472997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_22.asset
+  artifactKey: Guid(6a33a569c85ed2b4698a51862988fda4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_22.asset using Guid(6a33a569c85ed2b4698a51862988fda4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '36d509851e9129faa08a6ae99318796a') in 0.058575 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_40.asset
+  artifactKey: Guid(c5236e0f7fea956489606fbc84da9ff6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_40.asset using Guid(c5236e0f7fea956489606fbc84da9ff6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7c9f312423fbbade26c35307c4008a97') in 0.0465551 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_19.asset
+  artifactKey: Guid(accf06697d485714e8f6d49d62589f11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_19.asset using Guid(accf06697d485714e8f6d49d62589f11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8bac2d64035250fa8cfc493fb3c10ea2') in 0.0422393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000306 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_34.asset
+  artifactKey: Guid(f41c18a9af479634eac53bde85496598) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_34.asset using Guid(f41c18a9af479634eac53bde85496598) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4cab9622d77d77214690f7decdbf223c') in 0.0392224 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_64.asset
+  artifactKey: Guid(cf8a7e76e38d5c84ea94f4b884242340) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_64.asset using Guid(cf8a7e76e38d5c84ea94f4b884242340) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '58577fef5c3e9ce19bfe362257465e34') in 0.0809227 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_27.asset
+  artifactKey: Guid(9bbbd356be8cf7e4b98df461509d2e2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_27.asset using Guid(9bbbd356be8cf7e4b98df461509d2e2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ca5da512a7fdc05c85969b96148f3586') in 0.0348285 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_50.asset
+  artifactKey: Guid(8e04ac0d51ffcab4e918805f8d1d0766) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_50.asset using Guid(8e04ac0d51ffcab4e918805f8d1d0766) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '79f9ed0bd4d3498b8ab4e0b47fe14d6d') in 0.0403826 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_12.asset
+  artifactKey: Guid(e41f3daba2e7430488c2f4851d2aab7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_12.asset using Guid(e41f3daba2e7430488c2f4851d2aab7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '12c0b9072c403d56405f5b8078213909') in 0.0396469 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_57.asset
+  artifactKey: Guid(a71092954b674ef4a81a28afc77d6bdf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_57.asset using Guid(a71092954b674ef4a81a28afc77d6bdf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '069403bcec108ef5f8156b93266ac0e5') in 0.0399695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_38.asset
+  artifactKey: Guid(b8d4cc97c51203d4d96f94ed0af93fa8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_38.asset using Guid(b8d4cc97c51203d4d96f94ed0af93fa8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '34c543f47d89b4d7084160f06e8a06a2') in 0.0424813 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_10.asset
+  artifactKey: Guid(cb124b46080caa644babcc56b0cbb644) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_10.asset using Guid(cb124b46080caa644babcc56b0cbb644) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a95c25730a0a5f3886afcab0366e8f98') in 0.0412736 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_24.asset
+  artifactKey: Guid(206e86b1dfd6f2a4794d28cc5c4eecfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_24.asset using Guid(206e86b1dfd6f2a4794d28cc5c4eecfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '615c88b7d73b1e379ffdaff9088f3d2d') in 0.0408849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_26.asset
+  artifactKey: Guid(2dd0b6ff26572eb428df460253535983) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_26.asset using Guid(2dd0b6ff26572eb428df460253535983) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88b192733c310894cc535757ca627cb3') in 0.0566141 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_21.asset
+  artifactKey: Guid(3349e67b40b00d94bbc79d37baf18765) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_21.asset using Guid(3349e67b40b00d94bbc79d37baf18765) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7c98d7f0aba1c7ef897c4d3d85f9af64') in 0.0373892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_33.asset
+  artifactKey: Guid(c9c848ba6d47a014dbf953147da0b289) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_33.asset using Guid(c9c848ba6d47a014dbf953147da0b289) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3f8333e501b56c05a2a82504d0421da1') in 0.0520251 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_55.asset
+  artifactKey: Guid(1aadf075428729a48a54ad1c2e6d6806) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_55.asset using Guid(1aadf075428729a48a54ad1c2e6d6806) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7a46b61c04d7069255c7cf6cca19ca09') in 0.030795 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/Sprites/Title Pallete/Tileset 1_68.asset
+  artifactKey: Guid(3c2e5309c1fdfcc43a7c405042e7bfdb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Title Pallete/Tileset 1_68.asset using Guid(3c2e5309c1fdfcc43a7c405042e7bfdb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f87a8d0c6f758f23f27186c0fcfae778') in 0.0497128 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 233.354533 seconds.
+  path: Assets/Sprites/Background_2.png
+  artifactKey: Guid(dfe1a744c1671a24a87206339507b327) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Background_2.png using Guid(dfe1a744c1671a24a87206339507b327) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6448c8db8e1c4c213321fef725d519e5') in 0.0922561 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.636784 seconds.
+  path: Assets/Sprites/Background_2.png
+  artifactKey: Guid(dfe1a744c1671a24a87206339507b327) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Background_2.png using Guid(dfe1a744c1671a24a87206339507b327) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '200fcf4fa9ad61cb5082f502e5a1c649') in 0.0483182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 215.429682 seconds.
+  path: Assets/Scenes/BlankLevel 2.unity
+  artifactKey: Guid(f57889988015e6f449c90efd55bb0caa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/BlankLevel 2.unity using Guid(f57889988015e6f449c90efd55bb0caa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7108aa3572e7c89a4d5b5b12ffa34c25') in 0.079199 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 68.185764 seconds.
+  path: Assets/Scenes/BlankLevel 2.unity
+  artifactKey: Guid(f57889988015e6f449c90efd55bb0caa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/BlankLevel 2.unity using Guid(f57889988015e6f449c90efd55bb0caa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f677a0513c3c3a202eef8f5cdf19d9c9') in 0.0323955 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
